@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mapa Conceptual Completo - Estado Peruano</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+}
+
+h1{
+    margin:20px;
+}
+
+.mapa{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+}
+
+.nodo{
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:12px;
+    width:280px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.nodo:hover{
+    transform:scale(1.06);
+    background:rgba(255,255,255,0.2);
+}
+
+.fila{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.linea{
+    width:3px;
+    height:30px;
+    background:white;
+}
+
+.info{
+    display:none;
+    margin-top:10px;
+    font-size:13px;
+    text-align:left;
+}
+
+.activo{
+    display:block;
+}
+
+.subnivel{
+    margin-top:10px;
+    padding-left:10px;
+    border-left:2px solid white;
+}
+
+img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-top:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🏛️ Estructura Completa del Estado Peruano</h1>
+
+<div class="mapa">
+
+<!-- PRINCIPAL -->
+<div class="nodo" onclick="toggle(this)">
+    ESTADO PERUANO
+    <div class="info">
+        Es la organización política y jurídica del Perú.<br><br>
+        ✔ Basado en la Constitución<br>
+        ✔ Busca el bienestar social<br>
+        ✔ Garantiza derechos y deberes
+    </div>
+</div>
+
+<div class="linea"></div>
+
+<!-- PODERES -->
+<div class="fila">
+
+<!-- EJECUTIVO -->
+<div class="nodo" onclick="toggle(this)">
+    Poder Ejecutivo
+    <img src="dente.jpg">
+    <div class="info">
+        Dirige el país y ejecuta las leyes.<br><br>
+
+        <div class="subnivel">
+        • Presidente de la República<br>
+        → Jefe de Estado y Gobierno<br>
+        → Representa al país<br>
+        </div>
+
+        <div class="subnivel">
+        • Consejo de Ministros<br>
+        → Apoya al presidente<br>
+        → Gestiona sectores (salud, educación, etc.)
+        </div>
+
+        <div class="subnivel">
+        FUNCIONES:<br>
+        - Ejecutar leyes<br>
+        - Administrar recursos públicos<br>
+        - Mantener orden interno<br>
+        </div>
+    </div>
+</div>
+
+<!-- LEGISLATIVO -->
+<div class="nodo" onclick="toggle(this)">
+    Poder Legislativo
+    <img src="legis.jpg">
+    <div class="info">
+        Encargado de crear leyes.<br><br>
+
+        <div class="subnivel">
+        • Congreso unicameral (130 congresistas)
+        </div>
+
+        <div class="subnivel">
+        FUNCIONES:<br>
+        - Crear y modificar leyes<br>
+        - Fiscalizar al Ejecutivo<br>
+        - Aprobar presupuesto nacional
+        </div>
+
+        <div class="subnivel">
+        EJEMPLO:<br>
+        Leyes educativas o económicas
+        </div>
+    </div>
+</div>
+
+<!-- JUDICIAL -->
+<div class="nodo" onclick="toggle(this)">
+    Poder Judicial
+    <img src="judi.jpg">
+    <div class="info">
+        Administra justicia en el país.<br><br>
+
+        <div class="subnivel">
+        • Corte Suprema<br>
+        • Juzgados especializados
+        </div>
+
+        <div class="subnivel">
+        FUNCIONES:<br>
+        - Resolver conflictos<br>
+        - Aplicar leyes<br>
+        - Sancionar delitos
+        </div>
+
+        <div class="subnivel">
+        EJEMPLO:<br>
+        Juicios civiles o penales
+        </div>
+    </div>
+</div>
+
+</div>
+
+<div class="linea"></div>
+
+<!-- ORGANISMOS -->
+<div class="nodo" onclick="toggle(this)">
+    Organismos Constitucionales Autónomos
+    <div class="info">
+
+        <div class="subnivel">
+        • Tribunal Constitucional<br>
+        → Interpreta la Constitución
+        </div>
+
+        <div class="subnivel">
+        • Ministerio Público<br>
+        → Investiga delitos
+        </div>
+
+        <div class="subnivel">
+        • Defensoría del Pueblo<br>
+        → Protege derechos ciudadanos
+        </div>
+
+        <div class="subnivel">
+        • BCRP<br>
+        → Controla inflación y moneda
+        </div>
+
+        <div class="subnivel">
+        • Contraloría<br>
+        → Supervisa uso del dinero público
+        </div>
+
+    </div>
+</div>
+
+<div class="linea"></div>
+
+<!-- NIVELES -->
+<div class="nodo" onclick="toggle(this)">
+    Niveles de Gobierno
+    <div class="info">
+
+        <div class="subnivel">
+        • Gobierno Nacional<br>
+        → Presidente y ministerios
+        </div>
+
+        <div class="subnivel">
+        • Gobierno Regional<br>
+        → Gobernadores regionales
+        </div>
+
+        <div class="subnivel">
+        • Gobierno Local<br>
+        → Alcaldes y municipalidades
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+<script>
+function toggle(el){
+    let info = el.querySelector(".info");
+    info.classList.toggle("activo");
+}
+</script>
+
+</body>
+</html>
